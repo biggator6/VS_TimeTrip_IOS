@@ -1,32 +1,22 @@
 # VSTouchController — Xcode Project Setup
 
-These source files are a complete Phase 1 prototype. To build and run:
+This repo holds the complete Phase 1 prototype. To build and run:
 
-## 1. Create the Xcode project
+## 1. Open the project
 
-1. Open Xcode → **File → New → Project**
-2. Choose **App** under iOS
-3. Product Name: `VSTouchController`
-4. Interface: **SwiftUI**
-5. Language: **Swift**
-6. Save it inside `/Users/mborrow/documents/vsynth-emu/IOS_companion/`
+1. Clone `https://github.com/biggator6/VS_TimeTrip_IOS`.
+2. Open `VSTouchController.xcodeproj` in Xcode.
+3. Under Signing & Capabilities, pick your own team if it differs from the one saved in the project.
 
-## 2. Replace the generated files
+## 2. Source files
 
-Delete the Xcode-generated `ContentView.swift` (and any `App` file) and add these files from `IOS_companion/VSTouchController/`:
-
-- `VSTouchControllerApp.swift`
-- `ContentView.swift`
-- `MIDIManager.swift`
-- `PadSurfaceView.swift`
-
-Make sure all files are added to the **VSTouchController** target.
+All app sources sit at the repo root and are already members of the **VSTouchController** target.
 
 ## 3. Build settings
 
 No special entitlements are required for Bluetooth MIDI or USB MIDI on iOS. CoreMIDI is a system framework and is linked by default.
 
-- **Deployment Target:** iOS 16.0 or later
+- **Deployment Target:** iOS 17.6 or later (as set in the project)
 - **Device:** iPhone or iPad (iPad recommended for the pad surface)
 
 ## 4. Run
@@ -42,12 +32,15 @@ No special entitlements are required for Bluetooth MIDI or USB MIDI on iOS. Core
 ## 5. Files
 
 ```
-VSTouchController/
-├── VSTouchControllerApp.swift   # @main entry point
-├── ContentView.swift            # UI: pad, connection picker, mode toggle, channel
-├── MIDIManager.swift            # CoreMIDI wrapper: discovery, ports, CC send
-├── PadSurfaceView.swift         # XY touch surface (0–127 mapping)
-└── SETUP.md                     # this file
+VS_TimeTrip_IOS/
+├── VSTouchControllerApp.swift            # @main entry point
+├── ContentView.swift                     # UI: pad, connection picker, mode toggle, channel
+├── MIDIManager.swift                     # CoreMIDI wrapper: discovery, ports, CC send
+├── PadSurfaceView.swift                  # XY touch surface (0–127 mapping)
+├── VSTouchController-Bridging-Header.h   # Objective-C bridging header (empty for now)
+├── MyApp/Assets.xcassets                 # App assets
+├── VSTouchController.xcodeproj           # Xcode project
+└── SETUP.md                              # this file
 ```
 
 ## 6. What works in Phase 1

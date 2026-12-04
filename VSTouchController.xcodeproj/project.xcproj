@@ -141,7 +141,7 @@
     "MTL_ENABLE_DEBUG_INFO[config=Release]": "NO",
     "MTL_FAST_MATH": "YES",
     "ONLY_ACTIVE_ARCH[config=Debug]": "YES",
-    "PRODUCT_NAME[config=Release]": "VsTouchController",
+    "PRODUCT_NAME[config=Release]": "VSTouchController",
     "PROJECT_UNIQUE_VALUE": "ZWM5LGLW",
     "STRING_CATALOG_GENERATE_SYMBOLS": "YES",
     "SWIFT_ACTIVE_COMPILATION_CONDITIONS[config=Debug]": "DEBUG $(inherited)",
